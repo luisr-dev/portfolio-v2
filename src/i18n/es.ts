@@ -114,7 +114,7 @@ export const es: Translations = {
     label: '04 / contacto',
     description: '¿Tienes un proyecto en mente o simplemente quieres conectar? Mi bandeja de entrada siempre está abierta.',
     email: 'me@luisr.dev',
-    github: 'github.com/luisrdev',
+    github: 'github.com/luisr-dev',
     linkedin: 'linkedin.com/in/luisrdev',
     twitter: '',
     cta: 'Envíame un email',
