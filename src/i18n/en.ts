@@ -112,7 +112,7 @@ export const en = {
     label: '04 / contact',
     description: 'Have a project in mind or just want to connect? My inbox is always open.',
     email: 'me@luisr.dev',
-    github: 'github.com/luisrdev',
+    github: 'github.com/luisr-dev',
     linkedin: 'linkedin.com/in/luisrdev',
     twitter: '',
     cta: 'Send me an email',
